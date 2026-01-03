@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>时空绘卷廊 · 数字艺术前台</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="cover-page">
+    <!-- 背景使用 主背景1.jpg -->
+    <div class="fullscreen-bg" style="background-image: url('assets/backgrounds/主背景1.jpg')"></div>
+
+    <!-- 主内容网格容器 -->
+    <main class="gallery-grid-container">
+        <!-- 左上区域：角色特写 -->
+        <section class="gallery-module hutao-module">
+            <div class="module-header">
+                <h3><i class="fas fa-star"></i> 角色特写</h3>
+                <div class="module-status">自动轮播中</div>
+            </div>
+            <div class="module-frame">
+                <img id="hutaoImage" src="assets/hutao/胡桃1.png" alt="角色特写">
+            </div>
+        </section>
+
+        <!-- 中上区域：主标题与入口 -->
+        <section class="gallery-module title-module">
+            <header class="main-title-header">
+                <h1 class="gallery-title">时空绘卷廊</h1>
+                <p class="gallery-subtitle">Chrono Pictura Gallery</p>
+            </header>
+            <div class="intro-card">
+                <h2><i class="fas fa-palette"></i> 多元世界艺术典藏</h2>
+                <p class="intro-text">
+                    这里汇集了来自不同次元的视觉绘卷。<br>
+                    星穹的轨迹、提瓦特的诗篇、新艾利都的潮音，<br>
+                    皆在此定格为永恒的艺术瞬间。
+                </p>
+                <div class="theme-tags">
+                    <span class="tag">崩坏：星穹铁道</span>
+                    <span class="tag">原神</span>
+                    <span class="tag">绝区零</span>
+                    <span class="tag">数字艺术</span>
+                </div>
+                <a href="gallery.html" class="enter-button">
+                    <i class="fas fa-door-open"></i> 进入主展厅
+                </a>
+                <p class="tech-hint"><i class="fas fa-desktop"></i> 为桌面端大屏体验优化</p>
+            </div>
+            <footer class="title-footer">
+                <p>© 2026 时空绘卷廊 · 本网站为个人艺术作品展示</p>
+            </footer>
+        </section>
+
+        <!-- 右上区域：今日绘历 -->
+        <section class="gallery-module calendar-module">
+            <div class="module-header">
+                <h3><i class="fas fa-calendar-alt"></i> 今日绘历</h3>
+                <button class="today-btn" id="goToday">今日</button>
+            </div>
+            <div class="calendar-module-container">
+                <div class="month-nav">
+                    <button class="nav-arrow" id="prevMonth"><i class="fas fa-chevron-left"></i></button>
+                    <span class="current-month" id="currentMonthLabel">九月 2026</span>
+                    <button class="nav-arrow" id="nextMonth"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="module-frame calendar-frame">
+                    <img id="monthImage" src="assets/calendar/September.png" alt="九月日历">
+                </div>
+            </div>
+        </section>
+
+        <!-- 左下区域：时光切片 -->
+        <section class="gallery-module rotate-module">
+            <div class="module-header">
+                <h3><i class="fas fa-images"></i> 时光切片</h3>
+                <div class="module-status">自动轮播中</div>
+            </div>
+            <div class="module-frame">
+                <img id="rotateImage" src="assets/rotate/轮换图片1.jpg" alt="时光切片">
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // 页面加载后初始化第一页的轮播和日历
+        window.addEventListener('load', function() {
+            // 初始化日历（如果日历元素存在）
+            if (document.getElementById('monthImage')) {
+                initCalendar();
+            }
+            // 初始化轮播
+            initHutaoRotation();
+            initRotateRotation();
+        });
+    </script>
+</body>
+</html>

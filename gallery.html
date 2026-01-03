@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>时空绘卷廊 · 主展厅</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="exhibition-page">
+    <!-- 背景使用 主背景2.jpg -->
+    <div class="fullscreen-bg" style="background-image: url('assets/backgrounds/主背景2.jpg')"></div>
+
+    <!-- 可扩展的主展厅内容 -->
+    <main class="exhibition-hall">
+        <header class="hall-header">
+            <a href="index.html" class="back-to-lobby">
+                <i class="fas fa-arrow-left"></i> 返回艺术前台
+            </a>
+            <h1>主展厅</h1>
+            <p class="hall-subtitle">策展空间 | 多元宇宙视觉交响</p>
+        </header>
+
+        <div class="hall-content" id="mainContentArea">
+            <!-- 展厅导航标签 -->
+            <div class="exhibition-tabs">
+                <div class="tabs-container">
+                    <button class="tab active" data-tab="worlds">
+                        <i class="fas fa-globe-asia"></i> 世界巡礼
+                    </button>
+                    <button class="tab" data-tab="characters">
+                        <i class="fas fa-user-circle"></i> 角色图鉴
+                    </button>
+                </div>
+            </div>
+
+            <!-- 展厅内容区域 -->
+            <div class="exhibition-content">
+                <!-- 世界巡礼展厅 -->
+                <div class="exhibition-section active" id="worlds-tab">
+                    <div class="section-header">
+                        <h2><i class="fas fa-globe-asia"></i> 世界巡礼</h2>
+                        <p class="section-subtitle">穿梭于不同次元的视觉史诗</p>
+                    </div>
+                    
+                    <div class="worlds-container">
+                        <!-- 原神·提瓦特 -->
+                        <div class="world-card" data-world="genshin">
+                            <div class="world-banner" style="background: linear-gradient(135deg, #2a6b7c, #3498db);">
+                                <div class="world-overlay">
+                                    <h3>原神 · 提瓦特</h3>
+                                    <p>七国巡礼，元素交响</p>
+                                </div>
+                            </div>
+                            <div class="world-grid">
+                                <div class="grid-item" style="background-image: url('assets/worlds/genshin1.jpg')"></div>
+                                <div class="grid-item" style="background-image: url('assets/worlds/genshin2.jpg')"></div>
+                                <div class="grid-item" style="background-image: url('assets/worlds/genshin3.jpg')"></div>
+                                <div class="grid-item" style="background-image: url('assets/worlds/genshin4.jpg')"></div>
+                            </div>
+                        </div>
+
+                        <!-- 崩坏：星穹铁道 -->
+                        <div class="world-card" data-world="starrail">
+                            <div class="world-banner" style="background: linear-gradient(135deg, #8a2be2, #4b0082);">
+                                <div class="world-overlay">
+                                    <h3>崩坏：星穹铁道</h3>
+                                    <p>银河列车，穿越群星</p>
+                                </div>
+                            </div>
+                            <div class="world-grid">
+                                <div class="grid-item" style="background-image: url('assets/worlds/starrail1.jpg')"></div>
+                                <div class="grid-item" style="background-image: url('assets/worlds/starrail2.jpg')"></div>
+                                <div class="grid-item" style="background-image: url('assets/worlds/starrail3.jpg')"></div>
+                                <div class="grid-item" style="background-image: url('assets/worlds/starrail4.jpg')"></div>
+                            </div>
+                        </div>
+
+                        <!-- 绝区零·新艾利都 -->
+                        <div class="world-card" data-world="zzz">
+                            <div class="world-banner" style="background: linear-gradient(135deg, #ff6b6b, #ee5a52);">
+                                <div class="world-overlay">
+                                    <h3>绝区零 · 新艾利都</h3>
+                                    <p>潮音都市，极限竞逐</p>
+                                </div>
+                            </div>
+                            <div class="world-grid">
+                                <div class="grid-item" style="background-image: url('assets/worlds/zzz1.jpg')"></div>
+                                <div class="grid-item" style="background-image: url('assets/worlds/zzz2.jpg')"></div>
+                                <div class="grid-item" style="background-image: url('assets/worlds/zzz3.jpg')"></div>
+                                <div class="grid-item" style="background-image: url('assets/worlds/zzz4.jpg')"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 角色图鉴展厅 -->
+                <div class="exhibition-section" id="characters-tab">
+                    <div class="section-header">
+                        <h2><i class="fas fa-user-circle"></i> 角色图鉴</h2>
+                        <p class="section-subtitle">多元宇宙的人格具现</p>
+                    </div>
+                    
+                    <div class="characters-container">
+                        <div class="character-filter">
+                            <button class="filter-btn active" data-filter="all">全部</button>
+                            <button class="filter-btn" data-filter="genshin">原神</button>
+                            <button class="filter-btn" data-filter="starrail">星穹铁道</button>
+                            <button class="filter-btn" data-filter="zzz">绝区零</button>
+                        </div>
+                        
+                        <div class="characters-grid">
+                            <!-- 角色卡片会通过JavaScript动态生成 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="hall-footer">
+            <p>时空绘卷廊 · 技术支持：HTML5 · CSS3 · JavaScript</p>
+        </footer>
+    </main>
+
+    <!-- 角色详情模态框 -->
+    <div class="character-modal" id="characterModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+            <div class="modal-body">
+                <div class="modal-image" id="modalCharacterImage"></div>
+                <div class="modal-info">
+                    <h3 id="modalCharacterName">角色名称</h3>
+                    <p class="modal-title" id="modalCharacterTitle">角色称号</p>
+                    <p class="modal-desc" id="modalCharacterDesc">角色描述</p>
+                    <div class="modal-game" id="modalCharacterGame">游戏名称</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
